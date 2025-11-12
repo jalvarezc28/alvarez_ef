@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- === Permisos de Internet / Red y Ubicación === -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Alvarez_ef">
+
+        <!-- Solo la actividad launcher debe estar exportada -->
+
+        <activity
+            android:name="alvarez.ef.org.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ===Seguridad básica ===
+             Aseguramos que el resto de Activities queden NO exportadas por defecto
+             (sin intent-filters explícitos) -->
+        <activity android:name="alvarez.ef.org.AdminPanelActivity" />
+        <activity android:name="alvarez.ef.org.DocentePanelActivity" />
+        <activity android:name="alvarez.ef.org.GestionUsuariosActivity"  android:label="Gestión de Usuarios" />
+        <activity android:name="alvarez.ef.org.GestionAmbientesActivity" android:label="Gestión de Ambientes" />
+        <activity android:name="alvarez.ef.org.GestionReservasActivity"  android:label="Gestión de Reservas" />
+        <activity android:name="alvarez.ef.org.VerReservasActivity"      android:label="Ver Estado de Reservas" />
+
+    </application>
+
+</manifest>

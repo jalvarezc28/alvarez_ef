@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">alvarez1_pa2</string>
+
+        <string-array name="estados_reserva_array">
+            <item>TODOS</item>
+            <item>PENDIENTE</item>
+            <item>APROBADA</item>
+            <item>RECHAZADA</item>
+        </string-array>
+</resources>

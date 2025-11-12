@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82953063153",
+    "project_id": "alvarezef-17d6d",
+    "storage_bucket": "alvarezef-17d6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82953063153:android:cf8fe1839c0c43809b7750",
+        "android_client_info": {
+          "package_name": "alvarez.ef.org"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAXHCDJK0BVzbjNHIMjhuHYyqtNT7dUgE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
